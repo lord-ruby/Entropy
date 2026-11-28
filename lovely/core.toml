@@ -49,8 +49,8 @@ match_indent = true
 [patches.pattern]
 target = '''engine/event.lua'''
 pattern = '''        other = {}'''
-position = "after"
-payload = ''',
+position = "before"
+payload = '''
 entr_desc = {},
 '''
 match_indent = true
